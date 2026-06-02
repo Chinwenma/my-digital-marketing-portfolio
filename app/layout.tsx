@@ -7,11 +7,11 @@ import Footer from "./components/layout/footer/Footer";
 //   title: "My Digital Marketing Portfolio",
 //   description:
 //     "Showcasing my work in digital marketing, including SEO, content creation, and social media management.",
-//   url: "https://www.mydigitalmarketingportfolio.com",
+//   url: "https://mydigitalmarketingportfolio.netlify.app/",
 //   siteName: "My Digital Marketing Portfolio",
 //   images: [
 //     {
-//       url: "https://www.mydigitalmarketingportfolio.com/og-image.jpg",
+//       url: "https://mydigitalmarketingportfolio.netlify.app/og-image.jpg",
 //       width: 1200,
 //       height: 630,
 //       alt: "My Digital Marketing Portfolio",
