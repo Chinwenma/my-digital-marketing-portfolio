@@ -17,16 +17,8 @@ const Navbar: React.FC = () => {
      
       {/* Navbar */}
       <div className="py-2 px-4 md:px-24 bg-[#f2f3f5] shadow-sm ">
-        <div className="flex items-center justify-between">
-          {/* Logo */}
-          <div className="flex items-center justify-center gap-2">
-            <Image
-              src="/assets/logo.png"
-              alt="logo"
-              width={40}
-              height={40}
-            />
-          </div>
+        <div className="flex items-center md:justify-center justify-end ">
+        
 
           {/* Desktop Menu */}
           <ul className="hidden md:flex gap-6 text-black/60 items-center justify-center">
@@ -34,7 +26,7 @@ const Navbar: React.FC = () => {
               <li key={link.id}>
                 <Link
                   href={link.href}
-                  className="hover:text-[#0de4d6] transition-colors duration-200"
+                  className="hover:text-[#18b67d] transition-colors duration-200"
                 >
                   {link.name}
                 </Link>
@@ -42,7 +34,6 @@ const Navbar: React.FC = () => {
             ))}
              <Button
                 label="Hire me"
-                variant="primary"
                 onClick={() => (window.location.href = "#contact")}
                 className="px-4 py-2 mt-2 text-white rounded-lg cursor-pointer font-medium"
               />
@@ -58,7 +49,7 @@ const Navbar: React.FC = () => {
               {isOpen ? (
                 <X className="w-6 h-6" />
               ) : (
-                <Menu className="w-6 h-6" />
+                <Menu className="w-6 h-6 " />
               )}
             </motion.button>
           </div>
@@ -67,13 +58,13 @@ const Navbar: React.FC = () => {
         {/* Mobile Menu */}
         {isOpen && (
           <motion.div
-            className="md:hidden bg-white shadow-md mt-4 rounded-md overflow-hidden"
+            className="md:hidden mt-4 rounded-md overflow-hidden"
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.3 }}
           >
-            <motion.ul className="flex flex-col space-y-4 p-4 text-center items-center justify-center">
+            <motion.ul className="flex flex-col space-y-18 p-4 text-center items-center justify-center">
               {nav.map((link, idx) => (
                 <motion.li
                   key={link.id}
@@ -83,7 +74,7 @@ const Navbar: React.FC = () => {
                 >
                   <Link
                     href={link.href}
-                    className="text-sm font-medium text-gray-700 hover:text-[#0de4d6] transition"
+                    className="text-sm font-medium text-gray-700 hover:text-[#18b67d] transition"
                     onClick={() => setIsOpen(false)}
                   >
                     {link.name}

@@ -6,7 +6,7 @@ import { Download } from "lucide-react";
 
 const Hero: React.FC = () => {
   return (
-    <section className="min-h-screen bg-[#f2f3f5] flex items-center">
+    <section className="min-h- bg-[#f2f3f5] flex items-center py-24">
       <div className="container mx-auto px-6 lg:px-16">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           {/* Content */}
@@ -62,6 +62,7 @@ const Hero: React.FC = () => {
     src="/assets/hero.jpg"
     alt="Developer Workspace"
     fill
+     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
     priority
     className="object-cover"
   />

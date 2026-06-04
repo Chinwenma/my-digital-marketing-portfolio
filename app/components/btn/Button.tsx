@@ -15,14 +15,8 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const baseStyles =
-    "inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2 text-sm font-medium shadow-sm transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2";
+    "inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2 text-sm font-medium shadow-sm transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 bg-[#18b67d] hover:bg-[#149766] focus:ring-[#18b67d]]";
 
-  const variants = {
-    primary:
-      "bg-gradient-to-r from-[#137c7f] to-[#20a1a5] text-white hover:opacity-90 focus:ring-[#137c7f]",
-    outline:
-      "border border-[#137c7f] bg-white text-[#137c7f] hover:bg-[#137c7f] hover:text-white focus:ring-[#137c7f]",
-  };
 
   return (
     <button
@@ -31,7 +25,6 @@ export default function Button({
       aria-busy={loading}
       className={cn(
         baseStyles,
-        variants[variant],
         "disabled:cursor-not-allowed disabled:opacity-60",
         className
       )}
