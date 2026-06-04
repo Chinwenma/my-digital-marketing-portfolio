@@ -7,11 +7,11 @@ import Skills from "./components/skills/Skills";
 export default function Home() {
   return (
     <main>
-    <Hero />
-    <About />
+  <Hero />
+    {/* <About />
     <Skills />
     <Projects />
-    <Contact />
+    <Contact /> */}
     </main>
   );
 }
